@@ -49,7 +49,7 @@ This project highlights the integration of software (assembly code) and hardware
 
 - `assemblyprog.txt`: Contains the 8086 assembly language code for traffic signal control.  
 - `Traffic_controller_using8086.pdsprj`: Proteus project file for simulation.  
-- `Traffic_controller_using8086.pdsprj.ARYAN.aryan.workspace`: Workspace settings for Proteus.  
+- `Traffic_controller_using8086.pdsprj.workspace`: Workspace settings for Proteus.  
 - `noname.exe`: Executable file of the assembled program.  
 - `README.md`: This documentation file.  
 
@@ -74,10 +74,10 @@ This project highlights the integration of software (assembly code) and hardware
 
 ## 🧑‍💻 Authors  
 
-- **Aryan Kanojia** (2K22/EC/56)  
+- **Ankit kumar** (2K22/EC/34)  
 - **Aditya Jain** (2K21/EC/15)  
 - **Akshat Gupta** (2K21/EC/19)  
-- **Kartik** (2K21/EC/114)  
+  
 
 ---
 
